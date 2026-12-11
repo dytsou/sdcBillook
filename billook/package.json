@@ -44,7 +44,7 @@
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.5",
-    "baseline-browser-mapping": "^2.11.39",
+    "baseline-browser-mapping": "^2.11.43",
     "tailwindcss": "^4.3.5"
   },
   "pnpm": {
